@@ -1,0 +1,21 @@
+
+PROJECT TITLE: Smart To-Do List Application
+
+OBJECTIVE:
+To develop a desktop application for managing daily tasks.
+
+MODULES:
+1. Add Task
+2. Delete Task
+3. Clear Tasks
+
+CONCEPTS USED:
+- Tkinter GUI
+- Lists
+- Functions
+- Event Handling
+
+FUTURE ENHANCEMENTS:
+- Save tasks to file
+- Reminder notifications
+- Due dates
